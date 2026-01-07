@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My First Sandbox</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Which button is the correct one</h1>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+<a
+  href="https://drive.google.com/file/d/1BeikEyhCGdcpEQA5SDEuJC4oyR5P6kgs/view?usp=sharing.com"
+  target="_blank"
+  class="button-link"
+>
+  <button>its the third one</button>
+</a>
+<a
+  href="https://drive.google.com/file/d/1pSJzxN8LmuUhwh6HsknzusYE-0eLigK6/view?usp=sharing.com"
+  target="_blank"
+  class="button-link"
+>
+  <button>its the second one</button>
+</a>
+<a
+  href="https://drive.google.com/file/d/1pSJzxN8LmuUhwh6HsknzusYE-0eLigK6/view?usp=sharing.com"
+  target="_blank"
+  class="button-link"
+>
+  <button>its the first one</button>
+</a>
+<a
+  href="https://drive.google.com/file/d/1pSJzxN8LmuUhwh6HsknzusYE-0eLigK6/view?usp=sharing.com"
+  target="_blank"
+  class="button-link"
+>
+  <button>its the fourth one</button>
+</a>
+
+<a href="https://old-site.com"></a>
+
+<h1 class="youtube-title">CHOOSE WISELY</h1>
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>My Game</title>
+  </head>
+  <body>
+    <h1>My Game</h1>
+    <p>Total Plays (this browser): <span id="play-counter">0</span></p>
+
+    <script>
+      // Get previous count from this browser
+      let plays = localStorage.getItem("plays") || 0;
+      plays++; // increment on page load
+      localStorage.setItem("plays", plays);
+
+      document.getElementById("play-counter").innerText = plays;
+    </script>
+  </body>
+</html>
